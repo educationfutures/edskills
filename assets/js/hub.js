@@ -31,6 +31,34 @@
       }
     });
   }
+  // Keep the search disclosure and keyboard focus in sync with the theme.
+  const searchButton = document.querySelector('.js-search-btn');
+  const searchOverlay = document.querySelector('.js-search-overlay');
+  if (searchButton && searchOverlay) {
+    searchOverlay.id = 'hub-site-search';
+    searchButton.setAttribute('aria-controls', searchOverlay.id);
+    searchOverlay.querySelector('form')?.setAttribute('role','search');
+    const syncSearch = () => {
+      const open = searchOverlay.classList.contains('expanded');
+      searchButton.setAttribute('aria-expanded', String(open));
+      searchOverlay.inert = !open;
+    };
+    new MutationObserver(syncSearch).observe(searchOverlay,{attributes:true,attributeFilter:['class']});
+    syncSearch();
+    const search = searchButton.closest('.search');
+    search.addEventListener('keydown',event => {
+      if(event.key === 'Escape' && searchOverlay.classList.contains('expanded')){
+        event.preventDefault();
+        searchOverlay.classList.remove('expanded');
+        searchButton.focus();
+      }
+    });
+    search.addEventListener('focusout',event => {
+      if(event.relatedTarget && !search.contains(event.relatedTarget)){
+        searchOverlay.classList.remove('expanded');
+      }
+    });
+  }
   const cards = [...document.querySelectorAll('.hub-tool-grid [data-group]')];
   const bar = document.querySelector('.hub-filterbar');
   if (cards.length && bar) {
@@ -47,7 +75,8 @@
   }
   const entry = document.querySelector('.content__entry');
   if (entry) {
-    const headings = [...entry.querySelectorAll('h3')];
+    const headings = [...entry.querySelectorAll('h2')];
+    if (!headings.length) headings.push(...entry.querySelectorAll('h3'));
     if(headings.length >= 4) {
       const aside=document.createElement('aside');aside.className='hub-contents';aside.setAttribute('aria-label','On this page');
       const details=document.createElement('details');

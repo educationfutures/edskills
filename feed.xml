@@ -3,7 +3,7 @@
     <title>Education Skills Hub</title>
     <link href="https://edskills.org/feed.xml" rel="self" />
     <link href="https://edskills.org" />
-    <updated>2026-10-12T14:02:29-05:00</updated>
+    <updated>2026-12-28T16:23:31-06:00</updated>
     <author>
         <name>EdSkills Hub</name>
     </author>
@@ -23,45 +23,28 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://edskills.org/media/posts/14/coach-digital-dashboard.png" alt="Coach Digital administration dashboard showing coaching engagement and targeted teaching practices" />
-                    A classroom observation is only the beginning. Coach Digital helps turn what a coach sees into a focused conversation, a practical next step, and a record of progress. Developed under the World Bank’s Coach initiative and used in Sierra Leone and Nepal, this open-source platform brings classroom observation, teacher feedback,&hellip;
+                    Coach Digital is an open-source platform that helps pedagogical leaders and teachers turn classroom observations into sustained professional learning. Developed through the World Bank’s Coach initiative, it connects the work of a coach in the classroom with the feedback, practice and follow-up that take place afterward. A mobile application supports&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                     <p><img src="https://edskills.org/media/posts/14/coach-digital-dashboard.png" class="type:primaryImage" alt="Coach Digital administration dashboard showing coaching engagement and targeted teaching practices" /></p>
-                <p>A classroom observation is only the beginning. Coach Digital helps turn what a coach sees into a focused conversation, a practical next step, and a record of progress. Developed under the World Bank’s Coach initiative and used in Sierra Leone and Nepal, this open-source platform brings classroom observation, teacher feedback, and program monitoring into one connected workflow. Its mobile app supports work without a continuous internet connection, with data synchronized when connectivity returns.</p>
-<h3><strong>Who this tool is for</strong></h3>
-<ul>
-<li>Pedagogical leaders, school heads, and coaches who support teachers through regular observation and feedback.</li>
-<li>Teachers developing foundational teaching skills through practical, ongoing professional support.</li>
-<li>Ministries, districts, and implementation partners seeking a locally adaptable system for managing and monitoring teacher coaching.</li>
-</ul>
-<h3><strong>What you get</strong></h3>
-<ul>
-<li><strong>A guided coaching cycle:</strong> Prepare with the teacher, observe the lesson, review teaching practices, give feedback, and agree on one micro-teaching practice to work on.</li>
-<li><strong>An app for the field:</strong> School and teacher profiles, observation ratings, feedback records, and previous sessions. Offline data storage and synchronization support visits where internet access is intermittent.</li>
-<li><strong>A view of teacher progress:</strong> Session histories preserve earlier feedback and agreed actions. The documented app makes teacher statistics available after at least three completed coaching sessions.</li>
-<li><strong>A dashboard for program teams:</strong> Filter by geography and time period to review participation, coaching activity, and targeted teaching practices. School management, data exports, and synchronization logs support day-to-day administration.</li>
-<li><strong>Local control:</strong> Adapt teaching practices, observation questions, language, branding, and deployment arrangements to your coaching model. The mobile app is published under the MIT license; check each component’s terms when reusing code.</li>
-</ul>
-<h3><strong>How to use it</strong></h3>
-<ol class="ordered-list"><li>Agree on the coaching model and teaching practices your program will support.</li><li>Have a technical team configure the app, backend, and dashboard for your context.</li><li>Register schools, prepare school QR codes, and train coaches to set up their devices.</li><li>Use the app to observe a lesson, discuss the evidence, and record one agreed improvement focus.</li><li>Return for follow-up coaching and use synchronized data to identify where teachers and coaches need support.</li></ol>
-<p><a href="https://edskills.org/how-to-guide-coach-digital/">For more detail, view the how-to guide for Coach Digital.</a></p>
-<h3><strong>Time and effort</strong></h3>
-<ul>
-<li><strong>Setup:</strong> A supported implementation needs a program owner, technical team, hosting, local adaptation, and field testing. Scope and existing infrastructure determine the schedule.</li>
-<li><strong>Use:</strong> Plan time for lesson preparation, classroom observation, a one-to-one feedback conversation, and follow-up. Set the frequency through your coaching program rather than treating the app as a fixed course.</li>
-<li><strong>Support:</strong> Budget for coach training, device and connectivity support, hosting, backups, and software maintenance. Open-source access removes a barrier to reuse; it does not remove operating costs.</li>
-</ul>
-<h3><strong>Languages</strong></h3>
-<ul>
-<li>The mobile source includes <strong>English and Nepali</strong> language files. The documentation is in English.</li>
-<li>Additional languages and locally appropriate coaching materials can be added through translation and software adaptation. Confirm availability in the build your program uses.</li>
-</ul>
-<h3><strong>Evidence and impact</strong></h3>
-<p>Sierra Leone and Nepal show how the shared platform can be used across different education systems. The World Bank’s technical guidance note adds design lessons from an earlier Mozambique pilot, particularly the importance of offline access and simple screens. These sources support a case for adaptable coaching infrastructure; they do not establish a measured effect of this app on student learning.</p>
-<p><a href="https://edskills.org/evidence-coach-digital/">Explore the evidence and case studies for Coach Digital.</a></p>
-<h3><strong>Program screenshots</strong></h3>
+                <p>Coach Digital is an open-source platform that helps pedagogical leaders and teachers turn classroom observations into sustained professional learning. Developed through the World Bank’s Coach initiative, it connects the work of a coach in the classroom with the feedback, practice and follow-up that take place afterward. A mobile application supports school visits, while an administration dashboard helps education teams understand where coaching is reaching teachers and where support is needed.</p>
+<h2><strong>Continuous professional development</strong></h2>
+<p>Teaching is a profession in which people learn through practice. A workshop can introduce a new approach, but teachers need opportunities to try it with their students, examine what happened and receive feedback from someone who understands their classroom. The <a href="https://www.worldbank.org/en/brief/2025/11/03/coach-helping-countries-accelerate-learning-by-improving-in-service-teacher-professional-development">World Bank’s Coach program</a> grew out of this challenge, developing resources that help education systems design professional development around the work teachers do each day.</p>
+<p>In a school system with hundreds or thousands of teachers, organizing regular visits is also a practical challenge. Coaches need access to relevant teaching materials and a record of previous conversations; school and district leaders need to know whether teachers are receiving support. Coach Digital was developed to help connect these responsibilities. The <a href="https://thedocs.worldbank.org/en/doc/2df31ff42d8922d9c52b01f946867f67-0140022024/original/MOBILE-application-how-to-note.pdf">technical guidance note by Moravec and Wilichowski (2023)</a> explains the design of the coaching process and considerations for building digital tools around it.</p>
+<h2><strong>The coaching process</strong></h2>
+<p>A coach and teacher begin by discussing the lesson and what the teacher hopes students will learn. During the observation, the coach records evidence using the practices and questions selected by the local program. After the lesson, the two review what happened, identify strengths and select a teaching practice that could benefit from further attention. The app provides a place to record the feedback and agreed action, so the next meeting can build on it.</p>
+<p>Consider a teacher introducing a new mathematical concept. An observation might reveal that the teacher explains the method clearly but only hears answers from a few confident students. A useful coaching conversation could focus on trying a way to check each student’s understanding. At a later visit, the coach and teacher can examine how this change worked. The value of the record is that both parties have a concrete point of reference for their discussion.</p>
+<p>The app also supports the logistical side of school visits, including teacher and school profiles, session histories and offline data collection. The dashboard gives program teams a way to review coaching activity by location and time period, look at the practices being selected for support, and investigate gaps in reporting. The documentation includes tools for school-based group reflection and communities of practice.</p>
+<h2><strong>Country implementations</strong></h2>
+<p>In Sierra Leone, the <a href="https://documents1.worldbank.org/curated/en/099031524124058392/pdf/P50091712b5f9e018181811fdcf75e0e093.pdf">World Bank’s report on teacher continuous professional development</a> describes the use of an Android application by School Quality Assurance Officers. The app connects individual observations and feedback with monthly teacher learning circles, where teachers have time to work together on a particular aspect of teaching. Nepal subsequently adapted the shared Coach platform to its own mentoring arrangements and professional development priorities.</p>
+<p>An earlier prototype in Mozambique exposed a practical constraint: connectivity in the field was less reliable than the development team had anticipated. Testing also pointed to the need for simpler screens. These experiences helped set priorities for the mobile platform, including offline functionality and a clear sequence of activities. Read more about the country experiences and what is known about results in the <a href="https://edskills.org/evidence-coach-digital/">evidence and case studies</a> section.</p>
+<h2><strong>Implementation requirements</strong></h2>
+<p>Coach Digital can be used by school leaders, pedagogical coaches, district teams and education authorities establishing a program of ongoing teacher support. The software is a starting point for local adaptation: teams define the teaching practices, observation questions, languages and reporting arrangements that fit their coaching model. The mobile source includes English and Nepali language resources, and the available documentation is in English.</p>
+<p>A new implementation needs Android devices for coaches, a hosted backend and administration dashboard, and a team that can maintain the software. Coaches need a connection for initial school setup and for synchronizing records after offline visits. The education authority should assign responsibility for teacher data, including who can view it, how long records are kept and what information is necessary for coaching.</p>
+<p>The budget should account for devices, hosting, local software adaptation, coach preparation, travel and ongoing technical support. The number and duration of coaching visits depend on the local program. Review the license terms in the repositories and discuss use of any associated training materials with the program team. The <a href="https://edskills.org/how-to-guide-coach-digital/">implementation guide</a> covers the technical setup, preparation of schools and coaches, and field testing before expansion.</p>
+<h2><strong>Program screenshots</strong></h2>
 <p>These examples come from the Coach Digital documentation. The figures shown are interface examples, not verified program results; screens and terminology may vary by deployment.</p>
 <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/14/gallery/coach-cycle.png" data-size="360x807"><img loading="lazy" src="https://edskills.org/media/posts/14/gallery/coach-cycle-thumbnail.png" alt="A guided sequence from observation to feedback" width="343" height="768"></a><figcaption>A guided sequence from observation to feedback</figcaption></figure>
@@ -69,7 +52,7 @@
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/14/gallery/coach-dashboard.png" data-size="3090x1850"><img loading="lazy" src="https://edskills.org/media/posts/14/gallery/coach-dashboard-thumbnail.png" alt="Review coaching engagement and targeted improvement areas" width="768" height="460"></a><figcaption>Review coaching engagement and targeted improvement areas</figcaption></figure>
 </div></div>
 <p>Screenshot source: <a href="https://github.com/WBG-Coach/coach-doc">WBG-Coach / coach-doc</a>.</p>
-<h3><strong>Access and links</strong></h3>
+<h2><strong>Access and links</strong></h2>
 <p>Coach Digital is an adaptable software suite. To use it in a school, obtain the approved application and school setup details from your program administrator. To establish a new implementation, start with the documentation and source code below.</p>
 <ul>
 <li><a href="https://github.com/WBG-Coach/coach-doc">Coach Digital documentation: app, administration, and deployment guides</a></li>
@@ -77,9 +60,13 @@
 <li><a href="https://github.com/WBG-Coach/coach-backend">Backend source code</a></li>
 <li><a href="https://github.com/WBG-Coach/coach-admin">Administration dashboard source code</a></li>
 <li><a href="https://thedocs.worldbank.org/en/doc/2df31ff42d8922d9c52b01f946867f67-0140022024/original/MOBILE-application-how-to-note.pdf">Building a Mobile Application for Teacher Coaching — World Bank technical guidance note (PDF)</a></li>
-<li><a href="https://www.worldbank.org/en/topic/teachers/brief/coach-helping-countries-accelerate-learning-by-improving-in-service-teacher-professional-development">World Bank Coach initiative</a></li>
+<li><a href="https://www.worldbank.org/en/brief/2025/11/03/coach-helping-countries-accelerate-learning-by-improving-in-service-teacher-professional-development">World Bank Coach initiative</a></li>
 </ul>
-<h3><strong>Contact</strong></h3>
+<h2><strong>Country implementation resources</strong></h2>
+<ul><li><a href="https://cehrd.gov.np/content/14426/teacher-mentoring-relationships-in-connection/">Nepal CEHRD: official teacher mentoring app notice and access instructions</a></li><li><a href="https://documents1.worldbank.org/curated/en/099031524124058392/pdf/P50091712b5f9e018181811fdcf75e0e093.pdf">World Bank country cases: Sierra Leone implementation, printed pages 18–19 (PDF)</a></li></ul>
+
+<h2><strong>Contact</strong></h2>
+
 <p>For questions about Coach resources or adapting the platform to your context, contact the World Bank Coach team: <a href="mailto:coach@worldbank.org">coach@worldbank.org</a>. For software issues, use the issue tracker in the relevant repository.</p>
 
             ]]>
@@ -92,59 +79,37 @@
         </author>
         <link href="https://edskills.org/digital-stars/"/>
         <id>https://edskills.org/digital-stars/</id>
-        <media:content url="https://edskills.org/media/posts/10/imagen_v2.png" medium="image" />
+        <media:content url="https://edskills.org/media/posts/10/digital-stars-bihor.png" medium="image" />
             <category term="Tools"/>
 
         <updated>2025-10-03T10:28:11-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://edskills.org/media/posts/10/imagen_v2.png" alt="Digital STARs" />
-                    The Digital STARs Program is the World Bank’s flagship initiative to close the digital divide in Romania. By 2026, it will train 100,000 citizens in basic digital skills, turning public libraries into community learning hubs. The program combines a life-centered curriculum, a blended learning model, and a nationwide training-of-trainers cascade&hellip;
+                        <img src="https://edskills.org/media/posts/10/digital-stars-bihor.png" alt="Librarians using laptops during Digital STARs training in Bihor County, Romania" />
+                    Digital STARs (Digital Skills Training of All Romanians) brings basic digital skills training into public libraries. Developed under Romania’s digital skills program with World Bank support, it combines a practical course with the support of librarians in local communities. Citizens can learn to use devices and online services to meet&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://edskills.org/media/posts/10/imagen_v2.png" class="type:primaryImage" alt="Digital STARs" /></p>
-                <p>The Digital STARs Program is the World Bank’s flagship initiative to close the digital divide in Romania. By 2026, it will train 100,000 citizens in basic digital skills, turning public libraries into community learning hubs. The program combines a life-centered curriculum, a blended learning model, and a nationwide training-of-trainers cascade to ensure no one is left behind in the digital transition.</p>
-<div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube-nocookie.com/embed/9CPmQm2IdhE?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
-<h3><strong>Who this tool is for</strong></h3>
-<ul>
-<li class="p1">Citizens with little or no digital skills, including women, youth, Roma, rural residents, pensioners, and the unemployed.</li>
-<li>Librarians and local facilitators who deliver training as community mentors.</li>
-<li>Schools, ministries, and NGOs seeking scalable models for digital inclusion.</li>
-</ul>
-<h3><strong>What you get</strong></h3>
-<ul>
-<li class="p1"><strong>Digital Skills Training:</strong> A 60-hour blended course aligned with Romania’s new DigCompRo framework, covering six key competence areas and 23 skills.</li>
-<li><strong>Life-centered curriculum:</strong> Three tracks – <em>Personal Life, Civic Life, Professional Life</em> – ensure skills are applied in everyday contexts.</li>
-<li><strong>Training-of-Trainers (ToT):</strong> A cascade model (20 master trainers → 700 librarians → 100,000 citizens) that empowers local mentors.</li>
-<li><strong>Modernized libraries:</strong> Over 1,100 libraries equipped with high-speed internet, computers, and trained staff as digital hubs.</li>
-<li><strong>Learning platform:</strong> A dedicated LMS with self-reflection tools, activities, and online resources to support hybrid learning.</li>
-</ul>
-<h3><strong>How to use it</strong></h3>
-<ol class="ordered-list">
-<li class="p1">Select and train librarians through the ToT program.</li>
-<li>Enroll citizens through public libraries and community outreach campaigns.</li>
-<li>Deliver the 60-hour blended course (online + in-person), applying modules to daily life events.</li>
-<li>Support learners with mentoring, hands-on practice, and peer-to-peer interaction.</li>
-<li>Monitor progress using built-in assessments and DigCompRo-based self-reflection questions.</li>
-</ol>
-<p><a href="https://edskills.org/how-to-guide-digital-stars/">For more detail, view the <em>how-to guide</em> for this program.</a></p>
-<h3><strong>Time and effort</strong></h3>
-<ul>
-<li class="p1">Setup: Train master trainers and librarians (Nov 2024–Apr 2025).</li>
-<li>Instruction: Citizens complete 60 hours of training, paced flexibly across 2–3 months.</li>
-<li>Support: Ongoing mentoring, coaching for librarians, and national webinars through June 2026.</li>
-</ul>
-<h3><strong>Languages</strong></h3>
-<ul>
-<li class="p1">Available in <strong><a href="https://competentedigitale.digital4all.gov.ro/">Romanian</a></strong> and <strong><a href="https://competentedigitale.digital4all.gov.ro/?lang=en">English</a></strong>.</li>
-<li>Adaptable to other languages with translation and localization.</li>
-</ul>
-<h3><strong>Evidence and impact</strong></h3>
-<p class="p3">Romania ranks last in the EU in basic digital skills (28% vs. 54% EU average). Adult participation in lifelong learning is also the lowest in the EU (4.9%). Digital STARs directly addresses this gap by equipping citizens with essential skills for personal, civic, and professional life. The program is part of Romania’s National Recovery and Resilience Plan (PNRR), modernizing libraries in all 42 counties and strengthening employability, e-government use, and social inclusion. <br><br>Its scalable design makes it a model for other countries facing similar challenges.</p>
-<p><a href="https://edskills.org/evidence-digital-stars/">For more detail, view the <em>evidence and case studies</em> page for this program.</a></p>
-<h3><strong>Program screenshots</strong></h3>
+                    <p><img src="https://edskills.org/media/posts/10/digital-stars-bihor.png" class="type:primaryImage" alt="Librarians using laptops during Digital STARs training in Bihor County, Romania" /></p>
+                <p>Digital STARs (Digital Skills Training of All Romanians) brings basic digital skills training into public libraries. Developed under Romania’s digital skills program with World Bank support, it combines a practical course with the support of librarians in local communities. Citizens can learn to use devices and online services to meet needs in their personal lives, at work and in their interactions with public institutions.</p>
+<h2><strong>Digital inclusion in Romania</strong></h2>
+<p>Being able to get online is increasingly part of everyday life. In Romania, however, gaps in connectivity and access to training can compound existing inequalities, particularly in rural areas. An adult who has never used an online form, a health portal or an email attachment may face obstacles when applying for a job, obtaining information or using a public service. With more services becoming digital, these basic skills are relevant across generations.</p>
+<p>The World Bank blog <a href="https://blogs.worldbank.org/en/education/empowering-adult-learners--navigating-digital-skills-in-the-ai-e">Empowering adult learners: Navigating digital skills in the AI era</a> explores the barriers that adults face when learning to use technology. Age is only one factor; previous experiences, access to opportunities and confidence matter as well. Digital STARs responds through an adult-learning model grounded in the tasks that participants want to accomplish, with support available in their own communities.</p>
+<h2><strong>Public libraries as learning centers</strong></h2>
+<p>Public libraries provide an existing network through which citizens can access computers, internet connections and people who can help them learn. Digital STARs prepares librarians to act as facilitators and supports the use of library spaces for digital training. The approach gives a library a role in education beyond its traditional collections and services.</p>
+<p>In April 2026, for example, the <a href="https://harghitacounty.ro/free-digital-training-courses-are-being-launched-in-libraries-in-harghita-county-through-the-digital-stars-programme/">Harghita County Council</a> described a county-wide initiative coordinated by the Kájoni János County Library in Miercurea Ciuc, with participation by libraries in towns and communes. Older adults, job seekers and others interested in improving their skills could register through the library network. This illustrates how local institutions can make a national training program accessible outside major urban centers.</p>
+<h2><strong>Digital skills for everyday life</strong></h2>
+<p>The <a href="https://competentedigitale.digital4all.gov.ro/">Digital STARs course</a> is structured around Romania’s DigCompRo framework for digital competence. It progresses across six areas, from getting started with devices to communication, information and media literacy, creating content, digital security and entrepreneurship. The curriculum connects those skills to personal, civic and professional life.</p>
+<p>Practical activities might involve comparing the reliability of information found online, writing and saving a document, accessing a government service or recognizing a suspicious message. The tasks build digital literacy through situations that citizens may encounter outside the classroom. A facilitator can help a participant identify where they are having difficulty and find ways to practice between sessions.</p>
+<p>The 60-hour blended course allocates 10 hours to online learning, 20 to meetings in person and 30 to independent study. Course versions are listed in Romanian and English on the Moodle learning platform. The program also uses a training cascade, in which prepared trainers support librarians who deliver the course locally.</p>
+<h2><strong>National and local implementation</strong></h2>
+<p>The original program set a goal of reaching 100,000 citizens by 2026. In its <a href="https://www.worldbank.org/en/results/2026/04/15/building-digital-skills-to-jobs-pathways-for-citizens-teachers-and-students-in-europe-and-central-asia">April 2026 results brief</a>, the World Bank reported training for 32,000 citizens and 1,000 librarians across 560 libraries in 23 counties. The <a href="https://edskills.org/evidence-digital-stars/">evidence and case studies</a> section provides more detail on participation and available findings.</p>
+<h2><strong>Library requirements and adaptation</strong></h2>
+<p>A library-based program needs computers, internet access, accessible learning spaces and staff time. Facilitators should be able to help adults register, use the equipment and practice tasks between sessions. In its <a href="https://harghitacounty.ro/free-digital-training-courses-are-being-launched-in-libraries-in-harghita-county-through-the-digital-stars-programme/">April 2026 announcement</a>, Harghita County offered courses free of charge through Romania’s National Recovery and Resilience Plan, with a recognized certificate for learners who completed the training. Ask participating libraries about current enrollment and certification arrangements.</p>
+<p>An institution adapting Digital STARs should consider the local languages, public services and devices learners use. The Romanian and English course versions offer a starting point for reviewing the curriculum. Budget for facilitator preparation, learner support, equipment, connectivity and administration of the course platform. The <a href="https://edskills.org/how-to-guide-digital-stars/">implementation guide</a> covers preparing trainers and libraries, recruiting learners and monitoring their progress. Contact the program team to discuss access to course materials for use outside Romania.</p>
+<figure class="post__video"><iframe loading="lazy" width="560" height="315" src="https://www.youtube-nocookie.com/embed/9CPmQm2IdhE?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en" title="Digital STARs program video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></figure>
+<h2><strong>Program screenshots</strong></h2>
 <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/10/gallery/Screenshot-2025-10-09-at-12.45.49.png" data-size="1276x985"><img loading="lazy" src="https://edskills.org/media/posts/10/gallery/Screenshot-2025-10-09-at-12.45.49-thumbnail.png" alt="Digital STARs Moodle screenshot" width="768" height="593"></a>
 <figcaption>Digital STARs Moodle screenshot</figcaption>
@@ -156,19 +121,13 @@
 <figcaption>Digital STARs Moodle screenshot - pretest</figcaption>
 </figure>
 </div></div>
-<h3><strong>Access and links</strong></h3>
-<ul>
-<li><strong>Course access</strong>:
-<ul>
-<li>Romanian: <a href="https://competentedigitale.digital4all.gov.ro/">https://competentedigitale.digital4all.gov.ro/</a></li>
-<li>English: <a href="https://competentedigitale.digital4all.gov.ro/?lang=en">https://competentedigitale.digital4all.gov.ro/?lang=en</a></li>
-</ul>
-</li>
-<li><a href="https://edskills.org/media/files/Digital STARs_one pager_v2.pdf">Program overview (PDF)</a></li>
-<li><a href="https://edskills.org/RAS Digital Skills_final presentation.pdf">Romania Digital Skills RAS presentation (PDF)</a>: Maximizing the uptake, outcomes and benefits stemming from the digital economy</li>
-<li>Librarian training handbooks – <i>coming soon</i></li>
-</ul>
-<h3><strong>Contact</strong></h3>
+<h2><strong>Access and links</strong></h2>
+<p>The public Moodle portal lists both versions of the basic digital skills course. Contact a participating library or the program team about enrollment and facilitator access.</p><ul><li><a href="https://competentedigitale.digital4all.gov.ro/">Digital STARs course portal (Romanian)</a></li><li><a href="https://competentedigitale.digital4all.gov.ro/?lang=en">Digital STARs course portal (English)</a></li><li><a href="https://edskills.org/RAS Digital Skills_final presentation.pdf">Romania Digital Skills RAS presentation (PDF)</a> · project background and original implementation plan.</li></ul>
+<h2><strong>Public sources</strong></h2>
+<ul><li><a href="https://competentedigitale.digital4all.gov.ro/">Official Digital STARs course portal and current course description</a></li><li><a href="https://www.worldbank.org/en/results/2026/04/15/building-digital-skills-to-jobs-pathways-for-citizens-teachers-and-students-in-europe-and-central-asia">World Bank implementation results, April 2026</a></li></ul>
+
+<h2><strong>Contact</strong></h2>
+
 <p class="p3">For more information or to adapt this program in your country, contact:</p>
 <p><strong>Alina Sava</strong> – <i>Senior Education Specialist, World Bank</i><br><a href="mailto:asava@worldbank.org">asava@worldbank.org</a></p>
 <p><strong>Cristóbal Cobo</strong> – <i>Senior Education Specialist, World Bank</i><br><a href="mailto:ccobo@worldbank.org">ccobo@worldbank.org</a></p>
@@ -182,77 +141,47 @@
         </author>
         <link href="https://edskills.org/teach-romania/"/>
         <id>https://edskills.org/teach-romania/</id>
-        <media:content url="https://edskills.org/media/posts/5/ro2.png" medium="image" />
+        <media:content url="https://edskills.org/media/posts/5/romania-classroom-collaboration-world-bank.jpg" medium="image" />
             <category term="Tools"/>
 
         <updated>2025-09-08T11:38:52-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://edskills.org/media/posts/5/ro2.png" alt="Learning socio-emotional skills" />
-                    Note: These resources are currently available in the Romanian language. TEACH is the World Bank’s classroom observation tool used worldwide to measure teaching practices and support professional development. It focuses on how teachers manage the classroom, deliver instruction, and engage students. By providing a structured framework for observation, TEACH helps&hellip;
+                        <img src="https://edskills.org/media/posts/5/romania-classroom-collaboration-world-bank.jpg" alt="Students collaborating on a classroom exercise in Frumușani, Romania" />
+                    Teach RO is Romania’s professional development and mentoring program for preschool and primary educators. It brings the World Bank’s Teach classroom observation framework into teacher training, helping teachers examine instructional practices, discuss classroom evidence with colleagues and mentors, and develop approaches that support children’s learning. The program combines online study,&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://edskills.org/media/posts/5/ro2.png" class="type:primaryImage" alt="Learning socio-emotional skills" /></p>
-                <p class="msg msg--warning"><em>Note</em>: These resources are currently available in the Romanian language.</p>
-<p class="p1"><a href="https://www.worldbank.org/en/topic/education/brief/teach-helping-countries-track-and-improve-teaching-quality"><strong>TEACH</strong></a> is the World Bank’s classroom observation tool used worldwide to measure teaching practices and support professional development. It focuses on how teachers manage the classroom, deliver instruction, and engage students. By providing a structured framework for observation, TEACH helps generate feedback that improves the quality of teaching.</p>
-<p class="p1"><strong><a href="https://teach.edu.ro">Teach RO</a></strong> offers a practical tool and course for observing teaching in <span class="s1"><strong>primary and preschool</strong></span> classrooms in Romania. The course focuses on core domains such as <span class="s1"><strong>classroom climate</strong></span> and <span class="s1"><strong>instruction</strong></span>, and is delivered on the Teach RO platform (<a href="https://teach.edu.ro">teach.edu.ro</a>).</p>
-<p class="p1">In Romania, TEACH has been adapted into a four-module e-learning program (plus introduction and evaluation) that goes beyond observation to actively train teachers. The modules combine international best practices with local classroom examples, equipping educators with strategies for effective instruction, positive classroom management, and stronger student engagement. This version offers Romanian teachers both the global rigor of TEACH and practical, context-specific support for improving their daily practice.</p>
-<h3><strong>Who it’s for</strong></h3>
-<ul>
-<li class="p1">Teachers and school leaders in primary or preschool education</li>
-<li>Methodologists, mentors, and inspectors who conduct classroom observations</li>
-<li class="p1">Faculties of education and NGOs supporting early-years and primary pedagogy</li>
-</ul>
-<h3><strong>What you learn</strong></h3>
-<ul>
-<li class="p1">How to use a structured observation framework in real classrooms</li>
-<li>How to document evidence on classroom climate and instructional practices</li>
-<li>How to give clear, actionable feedback to teachers based on observed behaviors</li>
-<li>How to support socio-emotional skills alongside classroom climate and instruction</li>
-</ul>
-<h3 class="p1"><strong>Format</strong></h3>
-<ul>
-<li class="p1">Online access via the <a href="https://teach.edu.ro">Teach RO platform</a></li>
-<li class="p1">Course content is organized around observation domains (climate, instruction, socio-emotional skills) and includes guided note-taking, coding practice, quizzes, and exemplars, plus a synchronous element</li>
-<li>Includes guidance, examples, and tools for use during live lessons</li>
-</ul>
-<h3><strong>Time and effort</strong></h3>
-<p class="p1">The Teach RO course is designed to fit educators’ real schedules. Most participants complete it over <strong><span class="s1">two to three weeks in a 40-hour training program</span></strong>, depending on how much classroom practice they choose to include.</p>
-<ul>
-<li class="p1">Each module can be completed independently.</li>
-<li>Observation activities can be integrated into regular class hours.</li>
-<li>The course requires only basic digital skills and internet access.</li>
-</ul>
-<p class="p1">The goal is to make professional reflection and feedback part of daily teaching, not an extra burden.</p>
-<h3><strong>Languages</strong></h3>
-<ul>
-<li class="p1">Available in <span class="s1"><strong>Romanian</strong></span>.</li>
-<li>Can be adapted for other countries (piloted in Armenia, Ukraine, Kosovo).</li>
-</ul>
-<h3><strong>Evidence and impact</strong></h3>
-<figure class="post__video"><iframe loading="lazy" width="560" height="314" src="https://www.youtube-nocookie.com/embed/9guYKZ2frnQ" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe></figure>
-<p>Teach has been piloted across several countries and is grounded in the World Bank’s global framework for measuring teaching practices. In Romania, it provides a scalable model for teacher training, reaching thousands of educators through online delivery. <span class="s1">Its indicators on </span><strong>classroom climate</strong><span class="s1"> and </span><strong>instructional quality</strong><span class="s1"> are used to:</span></p>
-<ul>
-<li class="p1"><span class="s1">Provide </span><strong>consistent, evidence-based feedback</strong><span class="s1"> to teachers.</span></li>
-<li class="p1">Support <span class="s1"><strong>school improvement plans</strong></span> and teacher mentoring.</li>
-<li class="p1">Build <span class="s1"><strong>national data</strong></span> on teaching quality and learning environments.</li>
-</ul>
-<p class="p4">Teachers and mentors who have applied the framework report clearer discussions about instruction, stronger professional trust, and visible improvement in student engagement.</p>
-<h3><strong>Screenshots</strong></h3>
+                    <p><img src="https://edskills.org/media/posts/5/romania-classroom-collaboration-world-bank.jpg" class="type:primaryImage" alt="Students collaborating on a classroom exercise in Frumușani, Romania" /></p>
+                <p>Teach RO is Romania’s professional development and mentoring program for preschool and primary educators. It brings the World Bank’s Teach classroom observation framework into teacher training, helping teachers examine instructional practices, discuss classroom evidence with colleagues and mentors, and develop approaches that support children’s learning. The program combines online study, practical workshops and coaching.</p>
+<h2><strong>Classroom practice and learning recovery</strong></h2>
+<p>Romania’s efforts to recover learning following the pandemic included a renewed focus on the quality of teaching. As described in the World Bank blog <a href="https://blogs.worldbank.org/en/europeandcentralasia/accelerating-learning-recovery-all-romania">Accelerating learning recovery for all in Romania</a>, the country drew on classroom observation and teacher development to support schools, in particular those facing disadvantages. Teach RO was developed from 2020 as part of these efforts, adapting the global Teach approach to Romanian classrooms.</p>
+<p>Education systems often have information about school attendance, resources and student assessment results, while the interactions between teachers and students are harder to describe. Classroom observation provides one way to build that understanding. The <a href="https://documents1.worldbank.org/curated/en/099022924082010719/pdf/P1627751ff06b000a1a1521fc3e37875271.pdf">Romanian adaptation report</a> describes the use of Teach RO to support professional learning through peer and school leader feedback. Its approach encourages educators to use observations to identify strengths and consider what could be improved.</p>
+<h2><strong>Classroom observation</strong></h2>
+<p>The <a href="https://www.worldbank.org/en/brief/2022/08/30/teach-helping-countries-track-and-improve-teaching-quality">World Bank’s Teach framework</a> gives observers a common set of criteria for discussing classroom practice, including the use of learning time and the quality of instruction. The primary instrument and the <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/266201615929721072">early childhood observation tool</a> reflect the different ways children learn at these ages. Teach RO organizes professional development around classroom culture, instruction and socioemotional skills.</p>
+<p>For example, an observer might look for how a teacher creates a supportive classroom environment, explains a new idea, uses a student’s answer to check understanding or encourages collaboration. Observers learn to describe what happened and compare their observations against the appropriate instrument. A teacher and mentor can use that record to discuss a specific aspect of practice, such as how children respond to questions or how the teacher supports students who need additional help.</p>
+<p>This shared basis for discussion has value at both classroom and system levels. It can help individual teachers identify priorities for their learning and help school leaders and education authorities identify common needs that could inform future professional development.</p>
+<h2><strong>Teacher training and mentoring</strong></h2>
+<p>The <a href="https://documents1.worldbank.org/curated/en/099121525083522210/pdf/P500917-3ce378b5-6ac7-45d2-8831-d44c3a1f8585.pdf">World Bank’s Romania SUNSET brief</a> describes a program with five self-paced modules totaling 40 hours, a two-day practical workshop and two four-hour online coaching meetings. During the first coaching meeting, participants reflect on their teaching using the Teach framework. The next introduces foundational teaching skills from the Coach program, including ways to check students’ understanding. Trained regional facilitators support the meetings.</p>
+<p>Additional materials on foundational learning and mentoring complemented the revised program during the 2024–2025 school year. The intention is for professional learning to extend into the classroom: teachers study examples, try approaches with their students and return to the conversation with evidence from their practice. School leaders and mentors have a role in making time for this process and supporting practical follow-up.</p>
+<h2><strong>Evaluation findings</strong></h2>
+<p>A randomized trial reported in the country brief included 901 primary and preschool educators from 193 school units. Training improved classroom culture and socioemotional practices, while training combined with mentoring strengthened instructional practices. Teachers whose starting Teach scores were lower benefited in particular from mentoring. The findings suggest that the support teachers receive after training can influence how they apply what they have learned.</p>
+<p>Romania also shared its experience with Moldova in 2024, where 116 participants completed training and 114 received observer certification. The <a href="https://edskills.org/evidence-teach-ro/">evidence and case studies</a> section explains the trial and adaptation experience in greater detail.</p>
+<h2><strong>School requirements and adaptation</strong></h2>
+<p>For an education authority or school system, Teach RO involves time for professional learning, classroom observation and feedback. Schools need facilitators who know the observation instruments, mentors who can work with teachers over time, and leaders who can make space for both. Authorities should agree on the purpose of observations and the use of observation records before training begins.</p>
+<p>The global Teach manuals provide a starting point for adaptation, while the Romanian professional development course needs review against the language, curriculum and teacher training arrangements of a new setting. The <a href="https://edskills.org/how-to-guide-teach-romania/">implementation guide</a> covers preparation and mentoring. Contact the program team about course access, current training and certification arrangements, and any associated costs.</p>
+<figure class="post__video"><iframe loading="lazy" title="Teach RO program video" referrerpolicy="strict-origin-when-cross-origin" width="560" height="314" src="https://www.youtube-nocookie.com/embed/9guYKZ2frnQ" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe></figure>
+<h2><strong>Screenshots</strong></h2>
 <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.36.png" data-size="1390x1105"><img loading="lazy" src="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.36-thumbnail.png" alt="Screenshot from Teach RO online course" width="768" height="611"></a></figure>
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.54.png" data-size="1390x1105"><img loading="lazy" src="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.54-thumbnail.png" alt="Screenshot from Teach RO online course" width="768" height="611"></a></figure>
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.30.23.png" data-size="1390x1105"><img loading="lazy" src="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.30.23-thumbnail.png" alt="Screenshot from Teach RO online course" width="768" height="611"></a></figure>
 <figure class="gallery__item"><a href="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.15.png" data-size="1390x1105"><img loading="lazy" src="https://edskills.org/media/posts/5/gallery/Screenshot-2025-10-20-at-13.29.15-thumbnail.png" alt="Screenshot from Teach RO online course" width="768" height="611"></a></figure>
 </div></div>
-<h3><strong>Links</strong></h3>
-<ul>
-<li class="p1"><span style="font-size: inherit;"><a href="https://teach.edu.ro">Teach RO</a></span></li>
-<li><a href="https://teach.edu.ro/courses/teach-ro/">Teach RO course</a></li>
-</ul>
-<h3><strong>Contact</strong></h3>
+<h2><strong>Access and resources</strong></h2>
+<p>The Teach RO course is hosted on teach.edu.ro. The site returned a certificate date error when checked on December 28, 2026. Contact the program team for current enrollment and access instructions. In the meantime, the global Teach manuals and the country brief are available.</p><ul><li><a href="https://www.worldbank.org/en/brief/2022/08/30/teach-helping-countries-track-and-improve-teaching-quality">Global Teach observation tools and manuals</a></li><li><a href="https://documents1.worldbank.org/curated/en/099121525083522210/pdf/P500917-3ce378b5-6ac7-45d2-8831-d44c3a1f8585.pdf">Romania SUNSET brief (PDF): training, evaluation and Moldova adaptation</a></li></ul>
+<h2><strong>Contact</strong></h2>
 <p class="p3">For more information or to bring Teach RO to your country, contact:</p>
 <p><span class="s1"><strong>Alina Sava</strong></span> – <i>Senior Education Specialist, World Bank<br></i><a href="mailto:asava@worldbank.org">asava@worldbank.org</a></p>
             ]]>
@@ -265,68 +194,40 @@
         </author>
         <link href="https://edskills.org/remedial-math-program/"/>
         <id>https://edskills.org/remedial-math-program/</id>
-        <media:content url="https://edskills.org/media/posts/4/RO1.png" medium="image" />
+        <media:content url="https://edskills.org/media/posts/4/romania-school-world-bank.jpg" medium="image" />
             <category term="Tools"/>
 
         <updated>2025-09-08T11:23:47-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://edskills.org/media/posts/4/RO1.png" alt="Image depicting graph paper, geometric shapes, and a compass" />
-                    Note: These resources are currently available in the Romanian language. The Remedial Math Program gives students who are falling behind a second chance to succeed. Built in Romania and piloted in vulnerable schools, it combines teacher support, engaging digital lessons, and diagnostic assessments. The program targets middle- and lower-secondary students&hellip;
+                        <img src="https://edskills.org/media/posts/4/romania-school-world-bank.jpg" alt="Students seated at desks in a Romanian classroom" />
+                    The Remedial Math Program helps Romanian mathematics teachers address gaps in foundational knowledge before students move on to more demanding mathematics. Developed by the Ministry of Education and Research with World Bank support, the program provides a structured set of digital lessons, diagnostic assessments and teacher learning materials. It focuses&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://edskills.org/media/posts/4/RO1.png" class="type:primaryImage" alt="Image depicting graph paper, geometric shapes, and a compass" /></p>
-                <p class="msg msg--warning"><em>Note</em>: These resources are currently available in the Romanian language.</p>
-<p>The Remedial Math Program gives students who are falling behind a second chance to succeed. Built in Romania and piloted in vulnerable schools, it combines teacher support, engaging digital lessons, and diagnostic assessments. The program targets middle- and lower-secondary students (grades 5–8) as well as those entering high school with weak math foundations, and helps them build essential skills step by step.</p>
-<h3><strong>Who this tool is for</strong></h3>
-<ul>
-<li class="p1">Students at risk of dropping out or underperforming in math, especially in grades 5–8.</li>
-<li>Teachers working in rural and underserved schools.</li>
-<li>Schools and ministries looking for scalable, low-cost remedial solutions.</li>
-</ul>
-<h3><strong>What you get</strong></h3>
-<ul>
-<li class="p1"><span class="s1"><strong>Foundational Teaching Skills (AFP modules):</strong></span> Eleven core skills for effective classroom practice, aligned with the World Bank’s TEACH framework. These include checking for understanding, feedback, adaptation, and building positive classroom climate.</li>
-<li class="p1"><span class="s1"><strong>Student learning units:</strong></span> Ten structured units delivered over 30 weeks (approx. 45 hours), covering numbers, algebra, geometry, and data &amp; probability. Each unit blends short theory blocks, guided practice, and quick checks for understanding.</li>
-<li class="p1"><span class="s1"><strong>Lesson skeleton and tutorials:</strong></span> Consistent templates that link diagnostics (e.g., BRIO) to instruction, ensuring every session follows a predictable, student-centered routine.</li>
-<li class="p1"><span class="s1"><strong>Diagnostic tool:</strong></span> Baseline and follow-up assessments (e.g., BRIO tests) that identify learning gaps from grades 5–8 and track progress.</li>
-<li class="p1"><span class="s1"><strong>Teacher resource kits:</strong></span> Guides, examples, and AI-supported materials to help teachers plan and deliver lessons effectively.</li>
-</ul>
-<h3><strong>How to use it</strong></h3>
-<ol class="ordered-list">
-<li class="p1">Run the diagnostic test to identify student needs and group them by skill gaps.</li>
-<li>Deliver the 10 learning units across 30 weeks (1.5–2 hours per week), using the lesson skeleton as your guide.</li>
-<li>Use the digital tutorials and the Relu avatar to demonstrate concepts and keep students engaged.</li>
-<li>Monitor progress with built-in assessments at the end of each unit, and regroup students when needed.</li>
-<li>Join webinars and training sessions to strengthen teacher practice and share experiences.</li>
-</ol>
-<p><a href="https://edskills.org/how-to-guide-remedial-math-program/">For more detail, view the "how-to" guide for this program.</a></p>
-<h3><strong>Time and effort</strong></h3>
-<ul>
-<li class="p1">Setup: Install program container on school servers or computers.</li>
-<li>Instruction: 30 weeks of learning (approx. 45 hours total).</li>
-<li>Support: 8 webinars offered during rollout.</li>
-</ul>
-<h3><strong>Languages</strong></h3>
-<ul>
-<li class="p1">Available in <span class="s1"><strong>Romanian</strong></span>.</li>
-<li>Adaptable to other languages with translation and subtitles.</li>
-</ul>
-<h3><strong>Evidence and impact</strong></h3>
-<p class="p3">Piloted in Romania under the PNRAS program, the Remedial Math Program directly addresses the skill gaps identified by national diagnostics and World Bank TEACH classroom observations. <br><br>BRIO assessments show that students struggle most with real numbers, data/graph interpretation, and early algebra. Teach classroom data highlight areas such as feedback, deeper thinking, and student collaboration. The program is designed to close these gaps through targeted instruction and consistent teaching practices. <br><br>Early results show that low-performing students can progress toward average performance levels, offering a more inclusive pathway through secondary education and reducing the need for private tutoring.</p>
-<p>For detailed findings, see our <a href="https://edskills.org/evidence-remedial-math-program/">Evidence &amp; Case Studies</a> post.</p>
-<h3><strong>Demonstration</strong></h3>
-<p class="p3"><i>(Coming soon.)</i></p>
-<h3><strong>Downloads and links</strong></h3>
-<ul>
-<li><a href="https://edskills.org/Early Grade Mathematics Toolkit-Initiating Dialogue on Early Mathematics_.pdf">Presentation: Early Grade Mathematics Toolkit-Initiating Dialogue on Early Mathematics (PDF)</a></li>
-<li class="p1"><a href="https://mate-remedial.s3.eu-west-1.amazonaws.com/start_server.bat">Offline version: Program container</a> (installation package) – <em><a href="https://edskills.org/media/files/Remedial Math_installation guide_en.pdf">instructions and user guide</a></em></li>
-<li><a href="http://54.154.242.254/">Online version</a> (no installation needed)</li>
-<li>Teacher handbooks and resource kits – <i>coming soon</i></li>
-</ul>
-<h3><strong>Contact</strong></h3>
+                    <p><img src="https://edskills.org/media/posts/4/romania-school-world-bank.jpg" class="type:primaryImage" alt="Students seated at desks in a Romanian classroom" /></p>
+                <p>The Remedial Math Program helps Romanian mathematics teachers address gaps in foundational knowledge before students move on to more demanding mathematics. Developed by the Ministry of Education and Research with World Bank support, the program provides a structured set of digital lessons, diagnostic assessments and teacher learning materials. It focuses on students in lower secondary education, particularly those in Grade 8 who need additional support to prepare for high school.</p>
+<h2><strong>Foundational mathematics and learning recovery</strong></h2>
+<p>Mathematics depends on earlier learning. A student who has difficulty understanding fractions or proportional relationships may struggle when those ideas become part of algebra, geometry or more advanced problem solving. Gaps that persist across school years become harder to address as new material builds on them. This is one reason for targeted support before students reach the transition to upper secondary education.</p>
+<p>Romania’s <a href="https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/div/Prezentare_program_Matematica_Remedial.pdf">official program presentation</a> draws on the national Grade 6 assessment, observations in schools and a Grade 9 baseline assessment from the ROSE project. The material shows that many students experienced difficulties with basic mathematical concepts, with gaps between urban and rural learners. The BRIO baseline report, available below, provides further context for students in participating ROSE high schools. The World Bank’s <a href="https://blogs.worldbank.org/en/europeandcentralasia/accelerating-learning-recovery-all-romania">account of Romania’s learning recovery efforts</a> places this work in the wider effort to support young people at risk of falling behind or leaving school early.</p>
+<h2><strong>Teaching at the right level</strong></h2>
+<p>One principle that informs the program is teaching at the right level: identifying a learner’s current understanding and using that information to choose the next learning activity. A teacher might begin by exploring why a student struggles to calculate a percentage. If the difficulty lies in understanding fractions, practicing an increasingly complex percentage problem alone may be less useful than revisiting proportion through visual representations and familiar examples.</p>
+<p>The program provides resources for teachers to organize this kind of support within a structured curriculum. Digital materials include explanations, examples, opportunities to practice, and assessments at the beginning and end of units. A virtual classroom assistant called Professor RELU introduces and illustrates material. Teachers guide the activities, observe students as they work and adapt the instruction to the needs they identify.</p>
+<p>The World Bank’s article <a href="https://blogs.worldbank.org/en/education/focus-improving-learning-experience-classroom">A focus on improving the learning experience in the classroom</a> discusses the wider evidence for structured pedagogy and teaching at the right level. The Romanian package applies these ideas to mathematics recovery through a sequence of lessons linked to the national curriculum.</p>
+<h2><strong>Student and teacher learning materials</strong></h2>
+<p>The student component comprises ten units over 30 weeks, with 45 hours of classroom activity. Each unit consists of three 90-minute sessions, beginning with an initial assessment, moving through guided activities, and ending with review and assessment. Accompanying theory sheets, practice exercises and teacher notes provide a basis for preparation and for revisiting concepts where students need further help. The materials cover core areas of mathematics, including number, algebra, geometry and data.</p>
+<p>The separate 20-hour teacher component addresses the pedagogy of remedial education and the use of digital technology and AI in mathematics teaching. Preparing teachers to select examples, respond to misconceptions and check learning is central to the model. The resources are designed to run on school infrastructure without requiring an internet connection during the lesson, and an English installation guide describes a local Windows setup.</p>
+<h2><strong>Implementation in Romania</strong></h2>
+<p>The Ministry’s <a href="https://www.edu.ro/node/8389">October 2025 launch announcement</a> reported registrations from 687 schools and interest from 1,576 mathematics teachers. The program prioritized schools participating in the national effort to reduce school dropout. Its materials can also support students in Grades 5–8 with gaps in mathematics and learners at the start of high school who need to revisit foundational concepts.</p>
+<p>The registration figures describe initial interest in using the materials. The contribution of the program to students’ mathematics learning still needs evaluation. The <a href="https://edskills.org/evidence-remedial-math-program/">evidence and case studies</a> section describes the diagnostic material and the reported implementation experience.</p>
+<h2><strong>School requirements and adaptation</strong></h2>
+<p>Schools need a mathematics teacher who can set aside time for the additional lessons, a suitable computer or local school-network installation, and support to maintain access to the materials. An authority considering adoption should budget for teacher preparation, teaching time, computers and technical support. The Ministry’s <a href="https://www.edu.ro/node/8389">October 2025 announcement</a> offered the resource package to participating Romanian schools at no charge; contact the program team about current access and arrangements for use elsewhere.</p>
+<p>The learning materials are in Romanian and follow the Romanian curriculum. Adaptation involves reviewing the sequence of topics, the diagnostic and final assessments, and the examples students encounter. A small pilot can help a school system determine which units fit its curriculum and where students need different materials. The <a href="https://edskills.org/how-to-guide-remedial-math-program/">implementation guide</a> covers planning, installation and assessment.</p>
+<h2><strong>Resources and access</strong></h2>
+<p>The original installer was unavailable during the October 2026 review and a replacement could not be verified in December. Contact <a href="mailto:remedialmath@edskills.org">remedialmath@edskills.org</a> for the current package and installation instructions.</p><ul><li><a href="https://edskills.org/media/files/Remedial Math_installation guide_en.pdf">Offline installation and user guide (English PDF)</a> · Windows setup; requires the installer supplied by your administrator.</li><li><a href="https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/div/Prezentare_program_Matematica_Remedial.pdf">Program presentation (Romanian PDF)</a> · lesson design and examples.</li><li><a href="https://www.edu.ro/node/8389">Ministry launch announcement, October 2025</a> · original implementation and registration arrangements.</li><li><a href="https://sbisj.ro/curriculum-si-inspectie-scolara/matematica/">Sibiu County School Inspectorate: program information</a> · description of the pilot and technical support.</li><li><a href="https://edskills.org/media/files/final_Raport_BRIO_BM_Mate.pdf">BRIO Grade 9 baseline report (Romanian PDF)</a> · evidence of prior mathematics knowledge in participating ROSE high schools.</li></ul>
+<h2><strong>Contact</strong></h2>
+
 <p class="p3">For more information or to adapt this program in your country, contact: <a href="mailto:remedialmath@edskills.org">remedialmath@edskills.org</a></p>
             ]]>
         </content>
